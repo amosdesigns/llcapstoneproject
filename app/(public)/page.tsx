@@ -1,20 +1,15 @@
-import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import Hero from "@/components/home/Hero";
+import Specials from "@/components/home/Specials";
+import Testimonials from "@/components/home/Testimonials";
+import BookTable from "@/components/home/BookTable";
 
 export default function Home() {
   return (
-    <div>
-      <h1>
-        <Image
-          src="/img/logo.png"
-          alt="Little Lemon Logo"
-          width={100}
-          height={100}
-          className="rounded-full"
-          
-          />
-        Little Lemon</h1>
-      <Button>Click me</Button>
-    </div>
+    <main >
+      <Hero />
+      <Specials />
+      <BookTable/>
+      <Testimonials />
+    </main>
   );
 }

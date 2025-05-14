@@ -120,3 +120,14 @@
     @apply bg-background text-foreground;
   }
 }
+@theme {
+  --color-regal-green: rgb(73, 94, 87); 
+}
+@layer components {
+  .bg-regal-green {
+    background-color: var(--color-regal-green);
+  }
+  .text-regal-green {
+    color: var(--color-regal-green);
+  }
+}

@@ -46,7 +46,7 @@ New York
 Nestled in the heart of bustling New York, Little Lemon is where modern flair meets cozy nostalgia. Our diverse, artisanal menu, featuring delectable bruschettas, succulent burgers, and refreshing Greek salads, is a testament to our belief that food is an art. Crafted by expert chefs with locally-sourced ingredients, our dishes not only delight the palate but nourish the soul. Whether you're seeking a romantic dinner, a family meal, or a relaxed atmosphere with friends, Little Lemon is your ideal culinary destination. Find us in the heart ofNew York for an unforgettable experience.
 
 
-Reserve a ta
+Reserve a table
 color
 green   - rgb(73, 94, 87)
 yellow - rgb(244, 206, 20)
